@@ -8,7 +8,7 @@
     /* ---------- Reset ---------- */
     *{box-sizing:border-box;margin:0;padding:0}
     html,body{height:100%}
-    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;overflow:hidden;background:#0b1020;color:#fff}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;overflow:auto ;background:#0b1020;color:#fff}
 
     /* ---------- Background particle canvas ---------- */
     #bgCanvas{position:fixed;inset:0;z-index:0}
@@ -150,6 +150,15 @@
       .gift{display:none}
       .carousel img{height:100px}
     }
+
+    #sovit{
+      height: 200px;
+      width: 200px;
+      border-radius: 14px;
+    }
+    .margin {
+      margin-top: 50px;
+    }
   </style>
 </head>
 <body>
@@ -157,8 +166,16 @@
   <div class="wrap">
     <div class="card">
       <div class="hero">
-        <h1>Happy Birthday, Reenu 🎂</h1>
-        <p class="lead">This page is made with a lot of love — login below (username: <strong>Reenu</strong>) and birthday pass to reveal your surprise. Click, explore, and enjoy the animations!</p>
+        <h1>Happy Birthday, My Dear Reenu 🎂</h1>
+        <p class="lead" style="color: #888;">
+        <i> May your birthday be filled with love, laughter, surprises, and everything that makes you smile. I promise to stand by you, support you, and love you more with every passing day.</i>
+         <br>
+         <strong>
+          <i>
+            Happy Birthday, my Reenu 💕🎂
+          </i>
+         </strong>
+        </p>
 
         <div class="scene" aria-hidden="true">
           <div class="orb" id="orb"></div>
@@ -174,7 +191,7 @@
           <button class="btn" id="heartsToggle">Toggle Hearts</button>
         </div>
 
-        <div style="margin-top:10px;color:#9fb7d4;font-size:13px">Tip: try entering the password as <strong>15/12/2004</strong> or <strong>15122004</strong> if you copy-paste.</div>
+        <div style="margin-top:10px;color:#9fb7d4;font-size:13px">Tip: try entering the password as <strong>15/12/2004</strong> or <strong>15122004</strong></div>
       </div>
 
       <aside class="login">
@@ -185,6 +202,16 @@
         <input type="password" id="passInput" placeholder="DD/MM/YYYY" />
         <button class="btn" id="loginBtn">Open Surprise</button>
         <div id="loginMsg" style="margin-top:10px;font-size:13px;opacity:0.9"></div>
+        <div class="margin">
+          <p>Happy Birthday, Reenu 💕
+
+From the moment you came into my life, everything started feeling more beautiful. You bring happiness to my ordinary days and meaning to every moment. Loving you is the easiest and best thing I’ve ever done.
+
+On your birthday, I just want you to know how deeply special you are to me. May your life be filled with smiles, success, and all the love you deserve — especially mine.
+
+Thank you for being my girlfriend, my best friend, and my favorite person.
+Happy Birthday, my Reenu ❤️🎉</p>
+        </div>
       </aside>
     </div>
   </div>
@@ -200,11 +227,12 @@
       <div class="surprise-grid">
         <div>
           <div class="present" id="presentBox" aria-live="polite">
+            <img  id="sovit" src="Images/IMG-20251212-WA0028.jpg" alt="">
             <div class="ribbon" id="ribbonContainer"></div>
             <button class="open-btn" id="openPresent" aria-controls="carousel">Open Gift</button>
           </div>
 
-          <div style="margin-top:12px;color:#bcd6ee">Open the gift to reveal a message, photos, and small interactive games — all made with love.</div>
+          <div style="margin-top:12px;color:#bcd6ee"><b>Tap the gift…</b> a little surprise made just for you is waiting 💖🎁 — all made with love.</div>
 
           <div style="margin-top:12px">
             <div class="carousel" id="carousel" aria-live="polite" title="Photos carousel">
